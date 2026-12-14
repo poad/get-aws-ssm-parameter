@@ -28,17 +28,17 @@
   "license": "MIT",
   "dependencies": {
     "@actions/core": "^3.0.1",
-    "@aws-sdk/client-ssm": "^3.1184.0",
+    "@aws-sdk/client-ssm": "^3.1185.0",
     "source-map-support": "^0.5.21"
   },
   "devDependencies": {
     "@swc/cli": "^0.8.2",
-    "@swc/core": "^1.16.22",
+    "@swc/core": "^1.16.30",
     "@swc/helpers": "^0.5.24",
     "@types/node": "^26.6.11",
     "@vercel/ncc": "^0.45.0",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.1",
     "vitest": "^5.1.2"
