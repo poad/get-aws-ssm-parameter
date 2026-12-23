@@ -195,8 +195,8 @@ importers:
         specifier: ^3.0.1
         version: 3.0.1
       '@aws-sdk/client-ssm':
-        specifier: ^3.1190.0
-        version: 3.1190.0
+        specifier: ^3.1191.0
+        version: 3.1191.0
       source-map-support:
         specifier: ^0.5.21
         version: 0.5.21
@@ -248,8 +248,8 @@ importers:
         specifier: ^26.6.12
         version: 26.6.12
       aws-cdk:
-        specifier: ^2.1150.0
-        version: 2.1150.0
+        specifier: ^2.1151.0
+        version: 2.1151.0
       tsx:
         specifier: ^4.23.16
         version: 4.23.16
@@ -284,8 +284,8 @@ packages:
       - jsonschema
       - semver
 
-  '@aws-sdk/client-ssm@3.1190.0':
-    resolution: {integrity: sha512-dveNYpnM9G4g6Ei48n8ArKpNv37ZgEs9W2P48D1Zr3dhSCvBW4cmj7zXCHqfbhkUzSQwR+2igegcXF7p8U/JjQ==}
+  '@aws-sdk/client-ssm@3.1191.0':
+    resolution: {integrity: sha512-8Q3BNXvFLMRGqHdrDFr0hlCEKHbq3cPgDOPhgrctMNhTh28dHlVwMu3wq3FmTM5Ch6QQ3ueVpxjuFKtnW3q76A==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.982.0':
@@ -1348,8 +1348,8 @@ packages:
       - yaml
       - mime-types
 
-  aws-cdk@2.1150.0:
-    resolution: {integrity: sha512-As5zs8aeIaBmrX3vFroo1C+oKVAPL0fAmupF9A1uc3oBiRPArQbkdTEEnc6ojcpHx0f7J4U/xKO9nqgV1+l6fQ==}
+  aws-cdk@2.1151.0:
+    resolution: {integrity: sha512-4oR/AQfajnFs5x69z/u6qgsimrG9Wv5feqjCqnhIbdojRqJKnAJBW8lqFgV/+7BWfptKlZyByM/3f33Dgy0D0A==}
     engines: {node: '>= 22.0.0'}
     hasBin: true
 
@@ -2208,7 +2208,7 @@ snapshots:
 
   '@aws-cdk/cloud-assembly-schema@55.7.0': {}
 
-  '@aws-sdk/client-ssm@3.1190.0':
+  '@aws-sdk/client-ssm@3.1191.0':
     dependencies:
       '@aws-sdk/core': 3.982.0
       '@aws-sdk/credential-provider-node': 3.973.0
@@ -3004,7 +3004,7 @@ snapshots:
       '@aws-cdk/cloud-assembly-schema': 55.7.0
       constructs: 10.8.1
 
-  aws-cdk@2.1150.0: {}
+  aws-cdk@2.1151.0: {}
 
   b4a@1.9.1: {}
 
