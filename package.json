@@ -28,7 +28,7 @@
   "license": "MIT",
   "dependencies": {
     "@actions/core": "^3.0.1",
-    "@aws-sdk/client-ssm": "^3.1192.0",
+    "@aws-sdk/client-ssm": "^3.1193.0",
     "source-map-support": "^0.5.21"
   },
   "devDependencies": {
@@ -39,7 +39,7 @@
     "@vercel/ncc": "^0.45.1",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
